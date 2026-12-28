@@ -1,4 +1,4 @@
-function lambda = lambda_flight_calc_func(q, dq,u)
+calculfunction lambda = lambda_flight_calc_func(q, dq,u)
     % Only constraint forces
     x = q(1); y = q(2); th1 = q(3); th2 = q(4); th3 = q(5); th4 = q(6);
     ph1 = q(7); ph2 = q(8); ph3 = q(9); ph4 = q(10);
